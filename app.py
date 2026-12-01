@@ -108,7 +108,7 @@ def home():
     visit_count += 1
     
     # Đọc tên sinh viên từ biến môi trường của Render
-    student_name = os.environ.get("STUDENT_NAME", "Kỹ sư Cloud Tương Lai")
+    student_name = os.environ.get("STUDENT_NAME", "WooterMelone")
     
     # Lấy mã định danh của container đang chạy ứng dụng
     hostname = socket.gethostname()
